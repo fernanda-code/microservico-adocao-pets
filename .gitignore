@@ -1,0 +1,19 @@
+# Dependências
+node_modules/
+
+# Variáveis de ambiente
+.env
+backend/.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema/Editor
+.vscode/
+.DS_Store
+
+# Docker/temporários
+coverage/
+dist/
+build/
